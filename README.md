@@ -23,3 +23,5 @@ This project is built with:
 
 ![Demo Preview](todo-preview.jpg)
 
+👉 [Live Demo](https://nastiasolo.github.io/todo-list/)
+
